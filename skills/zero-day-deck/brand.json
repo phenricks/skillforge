@@ -1,0 +1,33 @@
+{
+  "name": "Zero-Day",
+  "tagline": "Cybersecurity & Technology",
+  "colors": {
+    "primary": "#00FF41",
+    "primary_dark": "#00CC34",
+    "background_dark": "#0D0D0D",
+    "background_darker": "#050505",
+    "background_card": "#1A1A1A",
+    "surface": "#222222",
+    "text_primary": "#F0F0F0",
+    "text_secondary": "#AAAAAA",
+    "text_muted": "#666666",
+    "white": "#FFFFFF",
+    "accent": "#00FF66",
+    "danger": "#FF3B30",
+    "warning": "#FFD60A"
+  },
+  "fonts": {
+    "heading": "Calibri",
+    "body": "Calibri Light",
+    "mono": "Consolas"
+  },
+  "logo": {
+    "path": null,
+    "width_inches": 1.2,
+    "position": "top-right"
+  },
+  "slide_dimensions": {
+    "width_inches": 13.333,
+    "height_inches": 7.5
+  }
+}
