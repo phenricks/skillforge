@@ -1,4 +1,5 @@
 *.pptx
 __pycache__/
 *.pyc
+model-map.json
 .DS_Store

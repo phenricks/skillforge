@@ -17,27 +17,26 @@ documented, tested, and maintained.
 
 ## Skills
 
-| Skill | Description | Hermes |
-|-------|-------------|--------|
-| [`zero-day-deck`](skills/zero-day-deck/) | Professional PowerPoint generation with brand identity — dark corporate tech aesthetic, 12+ slide layouts, 16:9 widescreen | ≥ 2.0 |
+| Skill | Description | Hermes | Docs |
+|-------|-------------|--------|------|
+| [`auto-model-router`](skills/auto-model-router/) | Auto-detect task complexity and route to cheapest capable model (flash ↔ pro). Conservative: doubt → stays on pro. Saves ~30% on API costs | ≥ 0.16 | [📖](docs/auto-model-router.md) |
+| [`zero-day-deck`](skills/zero-day-deck/) | Professional PowerPoint generation with brand identity — dark corporate tech aesthetic, 12+ slide layouts, 16:9 widescreen | ≥ 2.0 | [📖](docs/zero-day-deck.md) |
 
 ## Quick Install
 
 ```bash
 # Add Skillforge as a skill source
-hermes skills tap add https://github.com/USERNAME/skillforge
+hermes skills tap add https://github.com/phenricks/skillforge
 
-# Install a specific skill
-hermes skills install zero-day-deck
-
-# Or install all at once
+# Install skills
+hermes skills install auto-model-router
 hermes skills install zero-day-deck
 ```
 
 **Manual install:**
 
 ```bash
-git clone https://github.com/USERNAME/skillforge
+git clone https://github.com/phenricks/skillforge
 cp -r skillforge/skills/* ~/.hermes/skills/
 ```
 
@@ -79,3 +78,16 @@ To propose a new skill, open a PR with your skill directory under `skills/`.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+## Multi-Agent Support
+
+Skills in Skillforge are designed to work across multiple AI agent platforms:
+
+| Agent | auto-model-router | zero-day-deck |
+|-------|:-----------------:|:-------------:|
+| [Hermes](https://github.com/NousResearch/hermes-agent) | ✅ | ✅ |
+| [Claude Code](https://claude.ai) | ✅ | ✅ |
+| [OpenCode](https://opencode.ai) | ✅ | ✅ |
+| [Codex](https://openai.com) | ✅ | 🔜 |
+
+Each skill documents platform-specific commands where needed.

@@ -24,7 +24,6 @@ jobs:
               exit 1
             fi
 
-            # Extract YAML frontmatter between --- delimiters
             frontmatter=$(sed -n '/^---$/,/^---$/p' "$skill_file" | sed '1d;$d')
 
             if [ -z "$frontmatter" ]; then
@@ -32,10 +31,9 @@ jobs:
               exit 1
             fi
 
-            # Check required fields
-            for field in name description; do
+            for field in name description version author agents; do
               if ! echo "$frontmatter" | grep -q "^${field}:"; then
-                echo "::error file=${skill_file}::Missing required field '$field' in frontmatter"
+                echo "::error file=${skill_file}::Missing required field '${field}' in frontmatter"
                 exit 1
               fi
             done
